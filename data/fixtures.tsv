@@ -1,0 +1,21 @@
+title	content
+Database Index Basics	A database index helps locate rows.
+DATABASE Maintenance	Backups and vacuum keep a database healthy.
+Search Techniques	An index helps a database serve queries.
+Data Pipelines	Raw data flows through a batch pipeline.
+Index-only scans	A covering index can avoid reading table rows.
+Databases and Indexes	Plural forms are separate tokens.
+Database, index!	Punctuation separates these words.
+Transactions	Atomic commits maintain consistency.
+Concurrency Control	Locks and snapshots coordinate transactions.
+Empty Body	
+Query Planning	The planner estimates the cost of each plan.
+Search Engine	A text query can contain repeated terms.
+Buffer Cache	Pages stay in memory after a read.
+Storage Layout	Pages contain rows and free space.
+Prepared Statements	JDBC binds values as parameters.
+Unicode Example	Cafés and naïve words exercise ASCII tokenization.
+Service Version 16	PostgreSQL 16 supports several access methods.
+Backup and Recovery	Write-ahead logs support recovery.
+Repeated Terms	Database DATABASE database is one query term.
+Storage Index	A database stores rows on disk.
